@@ -1,0 +1,57 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+
+}
+
+.app {
+  background-color:white;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem;
+}
+.head{
+  color:black;
+  font-family: 'Billabong', cursive;
+
+}
+
+.loginup {
+  width: 300px;
+  margin-bottom:15px;
+
+  
+}
+
+.loginup input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 13px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  background:
+#f3f5f7;
+}
+
+.loginup input:focus {
+  border-color:#555;
+}
+
+.btn{
+  background:#808dfb;
+  margin-right:25px;   /* 👈 brings button UP near password */
+  color:white;
+  width:320px;
+  border-radius:10px;
+  
+}
+.header{
+  color:#0095f6;
+}
+.para{
+  color:rgba(0, 0, 0, 0.843);
+}
